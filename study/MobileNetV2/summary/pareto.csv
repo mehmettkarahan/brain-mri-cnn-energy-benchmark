@@ -1,0 +1,2 @@
+model,n,mean_train_cpu_gpu_kJ,sd_train_cpu_gpu_kJ,mean_accuracy,sd_accuracy,accuracy_fraction_per_kJ,pareto
+MobileNetV2,5,195.68519689901012,0.4959602129125024,0.8797499999999999,0.012323757543866226,0.004495741190142371,False

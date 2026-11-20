@@ -1,0 +1,12 @@
+{
+  "model": "ResNet34",
+  "seed": 1,
+  "scope": "run",
+  "window_start_utc": "2026-11-14T07:18:12.342209+00:00",
+  "window_end_utc": "2026-11-14T08:40:25.800500+00:00",
+  "first_sample_utc": "2026-11-14T07:18:11.430000+00:00",
+  "last_sample_utc": "2026-11-14T08:40:26.303000+00:00",
+  "samples": 4918,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

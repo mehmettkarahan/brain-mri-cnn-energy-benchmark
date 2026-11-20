@@ -1,0 +1,2 @@
+model,n,mean_train_cpu_gpu_kJ,sd_train_cpu_gpu_kJ,mean_accuracy,sd_accuracy,accuracy_fraction_per_kJ,pareto
+VGG16,5,1107.2561344441106,0.773194340075647,0.9280000000000002,0.007213269023126781,0.0008381077974030782,False

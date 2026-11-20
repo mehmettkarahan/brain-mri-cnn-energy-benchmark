@@ -1,0 +1,12 @@
+{
+  "model": "MobileNetV2",
+  "seed": 2,
+  "scope": "run",
+  "window_start_utc": "2026-11-15T00:32:11.163756+00:00",
+  "window_end_utc": "2026-11-15T01:17:24.876500+00:00",
+  "first_sample_utc": "2026-11-15T00:32:10.577000+00:00",
+  "last_sample_utc": "2026-11-15T01:17:25.076000+00:00",
+  "samples": 2704,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

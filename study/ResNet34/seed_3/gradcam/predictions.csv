@@ -1,0 +1,5 @@
+model,seed,test_path,true_class,predicted_class,probability,correct,target_layer,target_class,nonconstant_map
+ResNet34,3,glioma/Te-gl_0112.jpg,glioma,glioma,0.9999977350234985,True,layer4,glioma,True
+ResNet34,3,meningioma/Te-me_0274.jpg,meningioma,meningioma,1.0,True,layer4,meningioma,True
+ResNet34,3,notumor/Te-no_0232.jpg,notumor,notumor,0.9999967813491821,True,layer4,notumor,True
+ResNet34,3,pituitary/Te-pi_0264.jpg,pituitary,pituitary,0.9998868703842163,True,layer4,pituitary,True

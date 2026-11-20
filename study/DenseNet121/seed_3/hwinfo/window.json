@@ -1,0 +1,12 @@
+{
+  "model": "DenseNet121",
+  "seed": 3,
+  "scope": "run",
+  "window_start_utc": "2026-11-15T08:51:46.884771+00:00",
+  "window_end_utc": "2026-11-15T10:50:15.299500+00:00",
+  "first_sample_utc": "2026-11-15T08:51:46.484000+00:00",
+  "last_sample_utc": "2026-11-15T10:50:15.634000+00:00",
+  "samples": 7084,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

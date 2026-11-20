@@ -1,0 +1,12 @@
+{
+  "model": "AlexNet",
+  "seed": 4,
+  "scope": "run",
+  "window_start_utc": "2026-11-16T00:26:40.085295+00:00",
+  "window_end_utc": "2026-11-16T01:05:47.570000+00:00",
+  "first_sample_utc": "2026-11-16T00:26:39.185000+00:00",
+  "last_sample_utc": "2026-11-16T01:05:48.339000+00:00",
+  "samples": 2341,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

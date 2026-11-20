@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.benchmark.lock
+/runs/
+/data/train/
+/data/test/
+final_weights.pt
+final_weights.pt.tmp
+*.pt
+*.pth
+*.safetensors
+/analysis_study_*/
+
+# Image inputs and overlays
+/data/train/
+/data/test/
+/study/*/seed_*/gradcam/*.png
+/gradcam/**/input_mri/
+/gradcam/**/*.png
+/gradcam/**/*.pdf
+**/hwinfo_sensors.csv.gz

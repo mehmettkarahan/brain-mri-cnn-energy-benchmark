@@ -1,0 +1,12 @@
+{
+  "model": "EfficientNetB0",
+  "seed": 5,
+  "scope": "run",
+  "window_start_utc": "2026-11-16T12:17:35.361705+00:00",
+  "window_end_utc": "2026-11-16T13:18:40.545500+00:00",
+  "first_sample_utc": "2026-11-16T12:17:34.848000+00:00",
+  "last_sample_utc": "2026-11-16T13:18:41.159000+00:00",
+  "samples": 3654,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

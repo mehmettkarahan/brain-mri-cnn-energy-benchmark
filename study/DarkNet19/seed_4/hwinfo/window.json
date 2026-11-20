@@ -1,0 +1,12 @@
+{
+  "model": "DarkNet19",
+  "seed": 4,
+  "scope": "run",
+  "window_start_utc": "2026-11-15T20:03:31.335568+00:00",
+  "window_end_utc": "2026-11-15T21:16:14.026000+00:00",
+  "first_sample_utc": "2026-11-15T20:03:31.005000+00:00",
+  "last_sample_utc": "2026-11-15T21:16:14.609000+00:00",
+  "samples": 4348,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

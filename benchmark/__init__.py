@@ -1,0 +1,1 @@
+"""Brain MRI classification benchmark."""

@@ -1,0 +1,2 @@
+model,n,mean_train_cpu_gpu_kJ,sd_train_cpu_gpu_kJ,mean_accuracy,sd_accuracy,accuracy_fraction_per_kJ,pareto
+AlexNet,5,172.34908540630065,0.22720657139959302,0.9247499999999998,0.004541475531146236,0.005365563720979243,True

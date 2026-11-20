@@ -1,0 +1,5 @@
+model,seed,test_path,true_class,predicted_class,probability,correct,target_layer,target_class,nonconstant_map
+GoogLeNet,5,glioma/Te-gl_0112.jpg,glioma,glioma,0.9998517036437988,True,inception5b,glioma,True
+GoogLeNet,5,meningioma/Te-me_0274.jpg,meningioma,meningioma,0.999998927116394,True,inception5b,meningioma,True
+GoogLeNet,5,notumor/Te-no_0232.jpg,notumor,notumor,0.9999537467956543,True,inception5b,notumor,True
+GoogLeNet,5,pituitary/Te-pi_0264.jpg,pituitary,pituitary,0.9948205947875977,True,inception5b,pituitary,True

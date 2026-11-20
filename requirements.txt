@@ -1,0 +1,7 @@
+numpy
+scipy
+scikit-learn
+Pillow
+matplotlib
+tzdata
+codecarbon==3.3.2

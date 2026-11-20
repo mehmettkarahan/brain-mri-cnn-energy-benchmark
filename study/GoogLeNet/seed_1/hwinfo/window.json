@@ -1,0 +1,12 @@
+{
+  "model": "GoogLeNet",
+  "seed": 1,
+  "scope": "run",
+  "window_start_utc": "2026-11-13T21:26:43.814072+00:00",
+  "window_end_utc": "2026-11-13T22:24:43.814000+00:00",
+  "first_sample_utc": "2026-11-13T21:26:43.469000+00:00",
+  "last_sample_utc": "2026-11-13T22:24:44.689000+00:00",
+  "samples": 3468,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

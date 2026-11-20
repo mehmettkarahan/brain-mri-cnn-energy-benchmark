@@ -1,0 +1,12 @@
+{
+  "model": null,
+  "seed": 4,
+  "scope": "idle",
+  "window_start_utc": "2026-11-15T16:40:50.030+00:00",
+  "window_end_utc": "2026-11-15T16:41:50.035+00:00",
+  "first_sample_utc": "2026-11-15T16:40:49.306000+00:00",
+  "last_sample_utc": "2026-11-15T16:41:50.549000+00:00",
+  "samples": 62,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

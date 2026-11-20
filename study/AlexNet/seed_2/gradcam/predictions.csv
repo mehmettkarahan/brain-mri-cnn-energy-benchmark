@@ -1,0 +1,5 @@
+model,seed,test_path,true_class,predicted_class,probability,correct,target_layer,target_class,nonconstant_map
+AlexNet,2,glioma/Te-gl_0112.jpg,glioma,glioma,1.0,True,features.11,glioma,True
+AlexNet,2,meningioma/Te-me_0274.jpg,meningioma,meningioma,1.0,True,features.11,meningioma,True
+AlexNet,2,notumor/Te-no_0232.jpg,notumor,notumor,1.0,True,features.11,notumor,True
+AlexNet,2,pituitary/Te-pi_0264.jpg,pituitary,pituitary,0.9999994039535522,True,features.11,pituitary,True

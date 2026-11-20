@@ -1,0 +1,5 @@
+true_class,glioma,meningioma,notumor,pituitary
+glioma,175,17,0,8
+meningioma,1,197,2,0
+notumor,0,0,200,0
+pituitary,0,0,0,200

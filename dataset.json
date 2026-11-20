@@ -1,0 +1,68 @@
+{
+  "roots": {
+    "train": "data/train",
+    "test": "data/test"
+  },
+  "manifest_sha256": "dca6606a9e869fed1c397c7f35f5feec07d08259c9af2222799e84424a6d5c5e",
+  "source_counts": {
+    "train": 20000,
+    "test": 800
+  },
+  "counts": {
+    "train": {
+      "images": 15916,
+      "groups": 3957,
+      "by_class": {
+        "glioma": 3996,
+        "meningioma": 3976,
+        "notumor": 3948,
+        "pituitary": 3996
+      }
+    },
+    "validation": {
+      "images": 3992,
+      "groups": 990,
+      "by_class": {
+        "glioma": 1004,
+        "meningioma": 992,
+        "notumor": 992,
+        "pituitary": 1004
+      }
+    },
+    "test": {
+      "images": 800,
+      "groups": 798,
+      "by_class": {
+        "glioma": 200,
+        "meningioma": 200,
+        "notumor": 200,
+        "pituitary": 200
+      }
+    },
+    "quarantined_test_overlap": {
+      "images": 92,
+      "groups": 19,
+      "by_class": {
+        "meningioma": 32,
+        "notumor": 60
+      }
+    }
+  },
+  "split_seed": 2026,
+  "target_val_fraction": 0.2,
+  "provided_group_ids": false,
+  "duplicate_audit": {
+    "overlap_policy": "exact",
+    "max_phash_hamming_distance": 4,
+    "max_thumbnail_mean_absolute_difference": 9.0,
+    "logged_matches": 15146,
+    "match_counts_by_method": {
+      "augmentation_filename_family": 15000,
+      "identical_pixels_up_to_rotation_or_flip": 122,
+      "confirmed_train_test_pair": 24
+    },
+    "unconfirmed_direct_candidates": 2424,
+    "cross_label_matches": 0
+  },
+  "limitation": "Image matching does not establish patient independence. The official test set stays intact. Check unresolved perceptual candidates and original provenance."
+}

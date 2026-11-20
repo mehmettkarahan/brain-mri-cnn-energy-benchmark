@@ -1,0 +1,199 @@
+{
+  "protocol": {
+    "version": 2,
+    "script_sha256": "956f667bd3cc5784fb23929bbd07b4fb32c1c792c4e57ed7c8450206673c2e89",
+    "manifest_sha256": "dca6606a9e869fed1c397c7f35f5feec07d08259c9af2222799e84424a6d5c5e",
+    "profile": "study",
+    "models": [
+      "AlexNet",
+      "DarkNet19",
+      "DenseNet121",
+      "EfficientNetB0",
+      "GoogLeNet",
+      "MobileNetV2",
+      "ResNet18",
+      "ResNet34",
+      "ResNet50",
+      "VGG16"
+    ],
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "epochs": 25,
+    "max_batches": null,
+    "batch_size": 8,
+    "lr": 0.0001,
+    "weight_decay": 0,
+    "augmentation": "none",
+    "workers": 0,
+    "order_seed": 2026,
+    "deterministic": false,
+    "device": "cuda:0",
+    "input_size": [
+      224,
+      224
+    ],
+    "optimizer": "Adam",
+    "loss": "CrossEntropyLoss",
+    "scheduler": {
+      "type": "StepLR",
+      "step_size": 7,
+      "gamma": 0.1
+    },
+    "weights": null,
+    "selection": "fixed final epoch",
+    "precision": "float32, TF32 disabled",
+    "cooldown_seconds": 30.0,
+    "codecarbon": {
+      "version": "3.3.2",
+      "country": "TUR",
+      "interval_seconds": 5.0,
+      "tracking_mode": "machine",
+      "pue": 1.0,
+      "scope": "training and validation epoch loop; excludes setup, final test and Grad-CAM",
+      "cuda_run": true
+    },
+    "preprocessing": {
+      "resize": [
+        224,
+        224
+      ],
+      "convert_to": "RGB",
+      "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "shuffle": {
+      "train": true,
+      "validation": false,
+      "test": false
+    },
+    "torch": "2.6.0+cu118",
+    "torchvision": "0.21.0+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn": 90100,
+    "torch_threads": 8,
+    "torch_interop_threads": 8,
+    "platform": "Windows-10-10.0.22631-SP0",
+    "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+    "python": "3.10.11",
+    "gpu": "NVIDIA GeForce GTX 1650 Ti",
+    "gpu_total_MiB": 4095.6875,
+    "seed_idle_seconds": 60.0
+  },
+  "dataset": {
+    "roots": {
+      "train": "data/train",
+      "test": "data/test"
+    },
+    "manifest_sha256": "dca6606a9e869fed1c397c7f35f5feec07d08259c9af2222799e84424a6d5c5e",
+    "source_counts": {
+      "train": 20000,
+      "test": 800
+    },
+    "counts": {
+      "train": {
+        "images": 15916,
+        "groups": 3957,
+        "by_class": {
+          "glioma": 3996,
+          "meningioma": 3976,
+          "notumor": 3948,
+          "pituitary": 3996
+        }
+      },
+      "validation": {
+        "images": 3992,
+        "groups": 990,
+        "by_class": {
+          "glioma": 1004,
+          "meningioma": 992,
+          "notumor": 992,
+          "pituitary": 1004
+        }
+      },
+      "test": {
+        "images": 800,
+        "groups": 798,
+        "by_class": {
+          "glioma": 200,
+          "meningioma": 200,
+          "notumor": 200,
+          "pituitary": 200
+        }
+      },
+      "quarantined_test_overlap": {
+        "images": 92,
+        "groups": 19,
+        "by_class": {
+          "meningioma": 32,
+          "notumor": 60
+        }
+      }
+    },
+    "split_seed": 2026,
+    "target_val_fraction": 0.2,
+    "provided_group_ids": false,
+    "duplicate_audit": {
+      "overlap_policy": "exact",
+      "max_phash_hamming_distance": 4,
+      "max_thumbnail_mean_absolute_difference": 9.0,
+      "logged_matches": 15146,
+      "match_counts_by_method": {
+        "augmentation_filename_family": 15000,
+        "identical_pixels_up_to_rotation_or_flip": 122,
+        "confirmed_train_test_pair": 24
+      },
+      "unconfirmed_direct_candidates": 2424,
+      "cross_label_matches": 0
+    },
+    "limitation": "Image matching does not establish patient independence. The official test set stays intact. Check unresolved perceptual candidates and original provenance."
+  },
+  "pending_runs": [],
+  "runs_with_final_test": 50,
+  "runs_with_complete_training_sensor_energy": 50,
+  "runs_with_complete_training_wall_energy": 0,
+  "runs_with_codecarbon": 50,
+  "runs_with_partial_codecarbon": 0,
+  "runs_with_paired_gpu_energy": 50,
+  "idle_baselines": 5,
+  "idle_baselines_with_sensor_energy": 5,
+  "has_pareto_plot": true,
+  "paired_comparisons": 45,
+  "hwinfo_inputs": [
+    {
+      "path": "data/hwinfo_cpu_gpu.csv",
+      "columns": [
+        "CPU Package Power [W]",
+        "GPU Power Consumption [W]"
+      ]
+    }
+  ],
+  "wall_inputs": [],
+  "sensor_tz": "Europe/Istanbul",
+  "date_order": "DMY",
+  "max_sensor_gap_s": 3.1,
+  "max_wall_gap_s": 2.5,
+  "energy_method": "Trapezoidal integration of timestamped power with linear interpolation at phase boundaries; elapsed training/validation measured separately. Gross CPU+GPU is the primary component measure. Wall power includes system components and power-supply losses. Idle-adjusted values are secondary, signed estimates.",
+  "idle_method": "Each run uses the idle baseline recorded before its seed in that session, or the legacy session-wide baseline. The wait is fixed in time and does not enforce a temperature threshold. Idle windows are outside train/validation energy.",
+  "codecarbon_method": "Offline country-average CO2e and modeled/monitored component energy for the combined training and validation epoch loop. Partial GPU telemetry is excluded from CodeCarbon summary statistics.",
+  "gpu_energy_comparison_method": {
+    "scope": "Gross GPU energy, over the continuous training and validation epoch loop, including gaps between phases. CodeCarbon CPU, RAM and CO2e are outside this comparison.",
+    "window": "For new runs, align the CodeCarbon duration with monotonic brackets recorded around tracker start and stop, then interpolate each endpoint to UTC using the same local brackets. For legacy runs, use first training start to last validation end as a proxy. The UTC-window duration difference must not exceed 1% of the CodeCarbon duration or one second, whichever is smaller.",
+    "quality_control": "Only valid pairs with positive energies and uninterrupted HWiNFO coverage within the specified gap threshold contribute to summaries.",
+    "difference": "CodeCarbon minus HWiNFO in Wh, with relative difference divided by HWiNFO and expressed as a percentage. Model SD is sample SD across paired seeds.",
+    "interpretation": "Software telemetry cross-check on the same GPU. Both readings may rely on shared hardware sensors. Differences do not establish absolute accuracy, calibration or equivalence. Smoke results are exploratory."
+  },
+  "inference": "Training seeds are the paired experimental units. Confidence intervals describe variation across seeds on the fixed split, not patient-level uncertainty. Paired t assumes approximately normal differences; Wilcoxon assumes symmetric differences. Holm is applied within each metric and test family. With five nonzero pairs the smallest exact two-sided Wilcoxon p-value is 0.0625. Absent tests or Pareto files indicate insufficient paired runs or sensor coverage."
+}

@@ -1,0 +1,12 @@
+{
+  "model": "VGG16",
+  "seed": 4,
+  "scope": "run",
+  "window_start_utc": "2026-11-16T01:06:21.190578+00:00",
+  "window_end_utc": "2026-11-16T05:32:49.525500+00:00",
+  "first_sample_utc": "2026-11-16T01:06:20.426000+00:00",
+  "last_sample_utc": "2026-11-16T05:32:50.229000+00:00",
+  "samples": 15938,
+  "timestamp_input_timezone": "Europe/Istanbul",
+  "boundary_samples": "Includes the sample at or immediately before the start and at or immediately after the end."
+}

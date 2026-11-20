@@ -1,0 +1,5 @@
+model,seed,test_path,true_class,predicted_class,probability,correct,target_layer,target_class,nonconstant_map
+DarkNet19,2,glioma/Te-gl_0112.jpg,glioma,glioma,0.9999657869338989,True,features,glioma,True
+DarkNet19,2,meningioma/Te-me_0274.jpg,meningioma,meningioma,0.9999475479125977,True,features,meningioma,True
+DarkNet19,2,notumor/Te-no_0232.jpg,notumor,notumor,0.9999361038208008,True,features,notumor,True
+DarkNet19,2,pituitary/Te-pi_0264.jpg,pituitary,pituitary,0.9989357590675354,True,features,pituitary,True

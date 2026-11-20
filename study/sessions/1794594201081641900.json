@@ -1,0 +1,214 @@
+{
+  "profile": "study",
+  "notes": "",
+  "idle_start_utc": null,
+  "idle_end_utc": null,
+  "seed_idle": {
+    "1": {
+      "idle_start_utc": "2026-11-13T18:23:21.083+00:00",
+      "idle_end_utc": "2026-11-13T18:24:21.094+00:00"
+    }
+  },
+  "jobs": [
+    {
+      "model": "ResNet50",
+      "seed": 1
+    },
+    {
+      "model": "ResNet18",
+      "seed": 1
+    },
+    {
+      "model": "GoogLeNet",
+      "seed": 1
+    },
+    {
+      "model": "EfficientNetB0",
+      "seed": 1
+    },
+    {
+      "model": "DenseNet121",
+      "seed": 1
+    },
+    {
+      "model": "MobileNetV2",
+      "seed": 1
+    },
+    {
+      "model": "AlexNet",
+      "seed": 1
+    },
+    {
+      "model": "VGG16",
+      "seed": 1
+    },
+    {
+      "model": "ResNet34",
+      "seed": 1
+    },
+    {
+      "model": "DarkNet19",
+      "seed": 1
+    },
+    {
+      "model": "EfficientNetB0",
+      "seed": 2
+    },
+    {
+      "model": "ResNet34",
+      "seed": 2
+    },
+    {
+      "model": "GoogLeNet",
+      "seed": 2
+    },
+    {
+      "model": "DarkNet19",
+      "seed": 2
+    },
+    {
+      "model": "VGG16",
+      "seed": 2
+    },
+    {
+      "model": "ResNet18",
+      "seed": 2
+    },
+    {
+      "model": "ResNet50",
+      "seed": 2
+    },
+    {
+      "model": "AlexNet",
+      "seed": 2
+    },
+    {
+      "model": "DenseNet121",
+      "seed": 2
+    },
+    {
+      "model": "MobileNetV2",
+      "seed": 2
+    },
+    {
+      "model": "AlexNet",
+      "seed": 3
+    },
+    {
+      "model": "ResNet50",
+      "seed": 3
+    },
+    {
+      "model": "GoogLeNet",
+      "seed": 3
+    },
+    {
+      "model": "ResNet18",
+      "seed": 3
+    },
+    {
+      "model": "EfficientNetB0",
+      "seed": 3
+    },
+    {
+      "model": "DarkNet19",
+      "seed": 3
+    },
+    {
+      "model": "MobileNetV2",
+      "seed": 3
+    },
+    {
+      "model": "DenseNet121",
+      "seed": 3
+    },
+    {
+      "model": "VGG16",
+      "seed": 3
+    },
+    {
+      "model": "ResNet34",
+      "seed": 3
+    },
+    {
+      "model": "ResNet34",
+      "seed": 4
+    },
+    {
+      "model": "DenseNet121",
+      "seed": 4
+    },
+    {
+      "model": "DarkNet19",
+      "seed": 4
+    },
+    {
+      "model": "ResNet50",
+      "seed": 4
+    },
+    {
+      "model": "EfficientNetB0",
+      "seed": 4
+    },
+    {
+      "model": "AlexNet",
+      "seed": 4
+    },
+    {
+      "model": "VGG16",
+      "seed": 4
+    },
+    {
+      "model": "MobileNetV2",
+      "seed": 4
+    },
+    {
+      "model": "ResNet18",
+      "seed": 4
+    },
+    {
+      "model": "GoogLeNet",
+      "seed": 4
+    },
+    {
+      "model": "DarkNet19",
+      "seed": 5
+    },
+    {
+      "model": "AlexNet",
+      "seed": 5
+    },
+    {
+      "model": "ResNet34",
+      "seed": 5
+    },
+    {
+      "model": "GoogLeNet",
+      "seed": 5
+    },
+    {
+      "model": "EfficientNetB0",
+      "seed": 5
+    },
+    {
+      "model": "VGG16",
+      "seed": 5
+    },
+    {
+      "model": "ResNet18",
+      "seed": 5
+    },
+    {
+      "model": "ResNet50",
+      "seed": 5
+    },
+    {
+      "model": "MobileNetV2",
+      "seed": 5
+    },
+    {
+      "model": "DenseNet121",
+      "seed": 5
+    }
+  ]
+}

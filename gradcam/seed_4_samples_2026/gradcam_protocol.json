@@ -1,0 +1,28 @@
+{
+  "manifest_sha256": "dca6606a9e869fed1c397c7f35f5feec07d08259c9af2222799e84424a6d5c5e",
+  "training_seed": 4,
+  "sample_seed": 2026,
+  "sample_selection": "One per true class by seeded path hash.",
+  "target": "Predicted class logit",
+  "normalization": "Per-image min–max after ReLU and upsampling",
+  "target_layers": {
+    "AlexNet": "features.11",
+    "DarkNet19": "features",
+    "DenseNet121": "features",
+    "EfficientNetB0": "features",
+    "GoogLeNet": "inception5b",
+    "MobileNetV2": "features",
+    "ResNet18": "layer4",
+    "ResNet34": "layer4",
+    "ResNet50": "layer4",
+    "VGG16": "features.29"
+  },
+  "test_paths": {
+    "glioma": "glioma/Te-gl_0112.jpg",
+    "meningioma": "meningioma/Te-me_0274.jpg",
+    "notumor": "notumor/Te-no_0232.jpg",
+    "pituitary": "pituitary/Te-pi_0264.jpg"
+  },
+  "device": "cuda:0",
+  "torch": "2.6.0+cu118"
+}

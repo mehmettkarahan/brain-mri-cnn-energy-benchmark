@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "script_sha256": "956f667bd3cc5784fb23929bbd07b4fb32c1c792c4e57ed7c8450206673c2e89",
+  "manifest_sha256": "dca6606a9e869fed1c397c7f35f5feec07d08259c9af2222799e84424a6d5c5e",
+  "profile": "study",
+  "models": [
+    "AlexNet",
+    "DarkNet19",
+    "DenseNet121",
+    "EfficientNetB0",
+    "GoogLeNet",
+    "MobileNetV2",
+    "ResNet18",
+    "ResNet34",
+    "ResNet50",
+    "VGG16"
+  ],
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "epochs": 25,
+  "max_batches": null,
+  "batch_size": 8,
+  "lr": 0.0001,
+  "weight_decay": 0,
+  "augmentation": "none",
+  "workers": 0,
+  "order_seed": 2026,
+  "deterministic": false,
+  "device": "cuda:0",
+  "input_size": [
+    224,
+    224
+  ],
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "scheduler": {
+    "type": "StepLR",
+    "step_size": 7,
+    "gamma": 0.1
+  },
+  "weights": null,
+  "selection": "fixed final epoch",
+  "precision": "float32, TF32 disabled",
+  "cooldown_seconds": 30.0,
+  "codecarbon": {
+    "version": "3.3.2",
+    "country": "TUR",
+    "interval_seconds": 5.0,
+    "tracking_mode": "machine",
+    "pue": 1.0,
+    "scope": "training and validation epoch loop; excludes setup, final test and Grad-CAM",
+    "cuda_run": true
+  },
+  "preprocessing": {
+    "resize": [
+      224,
+      224
+    ],
+    "convert_to": "RGB",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "shuffle": {
+    "train": true,
+    "validation": false,
+    "test": false
+  },
+  "torch": "2.6.0+cu118",
+  "torchvision": "0.21.0+cu118",
+  "cuda_runtime": "11.8",
+  "cudnn": 90100,
+  "torch_threads": 8,
+  "torch_interop_threads": 8,
+  "platform": "Windows-10-10.0.22631-SP0",
+  "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "python": "3.10.11",
+  "gpu": "NVIDIA GeForce GTX 1650 Ti",
+  "gpu_total_MiB": 4095.6875,
+  "seed_idle_seconds": 60.0
+}

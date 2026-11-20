@@ -1,0 +1,2 @@
+model,n,mean_train_cpu_gpu_kJ,sd_train_cpu_gpu_kJ,mean_accuracy,sd_accuracy,accuracy_fraction_per_kJ,pareto
+ResNet50,5,576.8050065039795,0.5779044661497743,0.959,0.005405437077609933,0.0016626069281411198,False

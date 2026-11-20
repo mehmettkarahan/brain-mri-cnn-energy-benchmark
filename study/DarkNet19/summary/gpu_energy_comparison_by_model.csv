@@ -1,0 +1,2 @@
+model,planned_seeds,completed_runs,paired_runs,paired_seeds,timestamp_bracket_pairs,legacy_proxy_pairs,hwinfo_gpu_Wh_mean,hwinfo_gpu_Wh_sd,codecarbon_gpu_Wh_mean,codecarbon_gpu_Wh_sd,difference_Wh_mean,difference_Wh_sd,relative_difference_pct_mean,relative_difference_pct_sd,mean_absolute_relative_difference_pct
+DarkNet19,5,5,5,1 2 3 4 5,5,0,58.57672776859156,0.1200790082322879,56.12721001284331,0.08301020984072172,-2.449517755748255,0.053518458672667565,-4.181618054054736,0.08464193746989127,4.181618054054736

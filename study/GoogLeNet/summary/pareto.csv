@@ -1,0 +1,2 @@
+model,n,mean_train_cpu_gpu_kJ,sd_train_cpu_gpu_kJ,mean_accuracy,sd_accuracy,accuracy_fraction_per_kJ,pareto
+GoogLeNet,5,251.58536434362995,1.1635403481169857,0.976,0.002236067977499795,0.003879398956876213,True

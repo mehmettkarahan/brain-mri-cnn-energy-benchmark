@@ -1,0 +1,2 @@
+session,idle_seed,idle_start_utc,idle_end_utc,idle_sensor_status,idle_cpu_W,idle_gpu_W,idle_wall_status,idle_wall_W
+1794594623413273700.json,4,2026-11-15T16:40:50.030+00:00,2026-11-15T16:41:50.035+00:00,ok,8.127523324464992,5.098952589210519,no sensor log supplied,
