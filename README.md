@@ -34,6 +34,19 @@ python brain_tumor_benchmark.py test --out runs/full
 The recorded checkpoints are not included; new runs generate their own weights.
 For plot regeneration, run the corresponding scripts in `figures/`.
 
+### Original Training Script Verification
+
+The original training script used for the 50 experimental runs is provided in `source/original_training_script.py`.
+
+Its SHA-256 hash is:
+
+`956f667bd3cc5784fb23929bbd07b4fb32c1c792c4e57ed7c8450206673c2e89`
+
+This hash exactly matches the script identifier recorded in `protocol.json` and all 50 experiment completion records.
+
+The modular implementation in the `benchmark/` directory is not byte-identical to the original training script. The original script is provided to enable verification of the recorded experimental code version.
+
+
 ## Data
 
 Dataset: [Augmented Brain Tumor MRI Image Dataset](https://www.kaggle.com/datasets/hghdhygf/brain-tumor-mri-image-dataset) (S. Joshi, 2025; [DOI](https://doi.org/10.34740/KAGGLE/DS/6900133); ODC-By 1.0).
